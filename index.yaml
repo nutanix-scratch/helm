@@ -13832,11 +13832,11 @@ entries:
           email: cloudnative@nutanix.com
     apiVersion: v2
     appVersion: 2.4.0
-    created: "2026-12-03T09:07:46.465290388Z"
+    created: "2026-12-03T11:36:39.007714791Z"
     description: Helm chart for Nutanix Data Services for Kubernetes (NDK). NDK provides
       for application-centric data management services for containerized workloads
       managed by Kubernetes.
-    digest: 34787cd9df3e3d74918a008ccd2fb6f4e7ca39d7f9784f2d9a116c233f759d70
+    digest: 6963902ea636253d7dc9907cfb9e46ce513ea780e34dabb4220f335d6c4725e9
     home: https://github.com/nutanix-core/k8s-juno
     icon: https://avatars2.githubusercontent.com/u/6165865?s=200&v=4
     keywords:
@@ -13857,7 +13857,7 @@ entries:
     name: ndk
     type: application
     urls:
-    - https://github.com/nutanix-scratch/helm/releases/download/ndk-2.3.0-helm-chart-rc1/ndk-2.4.0.tgz
+    - https://github.com/nutanix-scratch/helm/releases/download/ndk-2.4.0-helm-chart-rc3/ndk-2.4.0.tgz
     version: 2.4.0
   - annotations:
       artifacthub.io/changes: |
@@ -20646,4 +20646,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-03T09:07:46.449257098Z"
+generated: "2026-12-03T11:36:38.990929544Z"
