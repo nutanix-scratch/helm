@@ -14722,6 +14722,26 @@ entries:
     version: 1.7.0
   nutanix-core-flow-container-security:
   - apiVersion: v2
+    appVersion: 1.2.0-rc1
+    created: "2026-12-04T10:15:12.461802086Z"
+    description: A Helm chart for Flow Container Security - EntityGroup Controller
+      and Flow Processor
+    digest: 25485ade56997730cddcf3ec04b388ef6900d550e825013ef59da6794b4cdeb1
+    keywords:
+    - flow
+    - security
+    - kubernetes
+    - entitygroup
+    - flow-processor
+    - nats
+    maintainers:
+    - name: Nutanix Flow Team
+    name: nutanix-core-flow-container-security
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/nutanix-flow-container-security-1.2.0-rc1-helm-chart/nutanix-core-flow-container-security-1.2.0-rc1.tgz
+    version: 1.2.0-rc1
+  - apiVersion: v2
     appVersion: 1.0.0-staging
     created: "2025-11-04T10:05:47.093726997Z"
     description: A Helm chart Flow CNS Kubernetes
@@ -20669,4 +20689,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-04T10:04:54.380103074Z"
+generated: "2026-12-04T10:15:12.459524997Z"
