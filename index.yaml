@@ -12690,6 +12690,16 @@ entries:
     version: 0.0.61-stg
   ncs-control-plane-operator:
   - apiVersion: v2
+    appVersion: 1.2.0-1364-c21a68ca511ddf3a8d63145df944babc1bb19699-stg
+    created: "2026-12-10T07:02:58.95634764Z"
+    description: A Helm chart for Kubernetes
+    digest: 2d9261b7d01556e20b7d251ecdb1817074c57afce7291f0dd66f4645378e2ddc
+    name: ncs-control-plane-operator
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/CNAOS-120-stg-ncs-control-plane-operator-helm/ncs-control-plane-operator-1.2.0-1364-stg.tgz
+    version: 1.2.0-1364-stg
+  - apiVersion: v2
     appVersion: 0.1.0
     created: "2026-05-20T19:23:25.457810283Z"
     description: A Helm chart for Kubernetes
@@ -20699,4 +20709,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-10T06:37:31.513533706Z"
+generated: "2026-12-10T07:02:58.954476519Z"
