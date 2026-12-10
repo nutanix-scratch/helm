@@ -12680,6 +12680,16 @@ entries:
     version: 999.999.62-stg
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-10T08:06:20.842404996Z"
+    description: A Helm chart for CN-AOS Collector
+    digest: 13086e214c64f54cdabb86c8af6feff5f4faf1012f7f041df4142b9107497305
+    name: ncs-collector-chart
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/CNAOS-120-stg-ncs-collector-chart-helm/ncs-collector-chart-1.2.0-354-stg.tgz
+    version: 1.2.0-354-stg
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2025-07-17T10:13:42.250704232Z"
     description: A Helm chart for ncs-collector
     digest: 9ec2db8c73bcd66cda7095ed02048786b31d97123d7be2fe66c652009eb455e4
@@ -20749,4 +20759,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-10T08:00:16.835877885Z"
+generated: "2026-12-10T08:06:20.840490777Z"
