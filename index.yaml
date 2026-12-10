@@ -1871,6 +1871,16 @@ entries:
   cnaos-host-manager:
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-10T07:40:11.994889677Z"
+    description: A Helm chart for CN-AOS Host Manager
+    digest: 733a68d8c9c962b00b08fdda11d54b140f1629f212872f44389e42a9dc21b7fa
+    name: cnaos-host-manager
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/CNAOS-120-stg-cnaos-host-manager-helm/cnaos-host-manager-1.2.0-462-stg.tgz
+    version: 1.2.0-462-stg
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2026-05-20T19:23:25.453340327Z"
     description: A Helm chart for CN-AOS Host Manager
     digest: 7476765882f88ca4d08814451db79acbcce09bfcc686be053646112ba752646e
@@ -20709,4 +20719,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-10T07:02:58.954476519Z"
+generated: "2026-12-10T07:40:11.992960975Z"
