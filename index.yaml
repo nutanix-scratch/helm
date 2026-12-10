@@ -1902,6 +1902,16 @@ entries:
     version: 1.1.0-132-stg
   cnaos-pvc-populator:
   - apiVersion: v2
+    appVersion: 1.2.0-251-72b8441a5407d891df0951c4d0e71f679e901f20
+    created: "2026-12-10T07:53:51.179454973Z"
+    description: A Helm chart for Kubernetes
+    digest: f87c70f80514d79d3801109e396c842e3e607d38697793b6d71807d289340ff5
+    name: cnaos-pvc-populator
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/CNAOS-120-stg-cnaos-pvc-populator-helm/cnaos-pvc-populator-1.2.0-251-stg.tgz
+    version: 1.2.0-251-stg
+  - apiVersion: v2
     appVersion: 1.1.0-174-5f7756fbf57a7b6a939a6159c4c82eee3a9f62d2
     created: "2026-05-20T19:23:25.454953511Z"
     description: A Helm chart for Kubernetes
@@ -20719,4 +20729,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-10T07:40:11.992960975Z"
+generated: "2026-12-10T07:53:51.177205554Z"
