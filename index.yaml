@@ -1889,6 +1889,25 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/cnaos-110-stage-1/cnaos-host-manager-1.1.0-309-stg.tgz
     version: 1.1.0-309-stg
+  cnaos-iam:
+  - annotations:
+      cnaos.nutanix.io/last-upstream-sync: "2026-03-20"
+      cnaos.nutanix.io/upstream-iam-proxy-version: "1831"
+      cnaos.nutanix.io/upstream-iam-themis-version: "14780"
+      cnaos.nutanix.io/upstream-iam-ui-version: "11546"
+      cnaos.nutanix.io/upstream-iam-user-authn-version: "19672"
+      cnaos.nutanix.io/upstream-sync-strategy: manual
+    apiVersion: v2
+    appVersion: 0.1.0
+    created: "2026-12-10T08:07:38.764167457Z"
+    description: A Helm chart for CNAOS IAM (Identity and Access Management) components
+      only
+    digest: 8a84802f835d9a4e18fc94d403f85c41b07bb96dcb387ff2efe17e418b29709b
+    name: cnaos-iam
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/CNAOS-120-stg-cnaos-iam-helm/cnaos-iam-1.2.0-46620-stg.tgz
+    version: 1.2.0-46620-stg
   cnaos-lvm-vg-operator:
   - apiVersion: v2
     appVersion: 0.1.0
@@ -20759,4 +20778,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-10T08:06:20.840490777Z"
+generated: "2026-12-10T08:07:38.761516853Z"
