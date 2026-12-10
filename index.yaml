@@ -1797,6 +1797,76 @@ entries:
           url: https://portal.nutanix.com/page/documents/list?type=software&filterKey=software&filterVal=Nutanix%20Cloud%20Native%20AOS
       artifacthub.io/prerelease: "false"
     apiVersion: v2
+    appVersion: 1.2.0-2-stg
+    created: "2026-12-10T21:10:59.557025091Z"
+    dependencies:
+    - name: ncs-cni
+      repository: https://nutanix-scratch.github.io/helm
+      version: 1.2.0-1312-stg
+    - name: ncs-cluster-operator
+      repository: https://nutanix-scratch.github.io/helm
+      version: 1.2.0-4531-stg
+    - name: ncs-control-plane-operator
+      repository: https://nutanix-scratch.github.io/helm
+      version: 1.2.0-1364-stg
+    - name: cnaos-host-manager
+      repository: https://nutanix-scratch.github.io/helm
+      version: 1.2.0-462-stg
+    - name: cnaos-pvc-populator
+      repository: https://nutanix-scratch.github.io/helm
+      version: 1.2.0-251-stg
+    - name: cnaos-lvm-vg-operator
+      repository: https://nutanix-scratch.github.io/helm
+      version: 1.2.0-600-stg
+    - name: ncs-nxctl
+      repository: https://nutanix-scratch.github.io/helm
+      version: 1.2.0-2272-stg
+    - name: ncs-metadata-exporter
+      repository: https://nutanix-scratch.github.io/helm
+      version: 1.2.0-312-stg
+    - name: ncs-collector-chart
+      repository: https://nutanix-scratch.github.io/helm
+      version: 1.2.0-354-stg
+    - name: cnaos-iam
+      repository: https://nutanix-scratch.github.io/helm
+      version: 1.2.0-46620-stg
+    description: A Helm chart for Deploying Nutanix Cloud Native AOS. Cloud Native
+      AOS allows you to leverage nutanix enterprise storage and data management for
+      containerized applications running on Baremetal with Nutanix Kubernetes Platform.
+    digest: 8802f85520a1dfca5c59e6f4dbe8b4a0a528faca5fa4db1e4eb30b24dd86d0ba
+    home: https://www.nutanix.com/products/kubernetes-management-platform/cloud-native-aos
+    icon: https://avatars2.githubusercontent.com/u/6165865?s=200&v=4
+    keywords:
+    - Storage
+    - Volumes
+    - Files
+    - StorageClass
+    - Nutanix
+    - Cloud Native AOS
+    - AOS
+    kubeVersion: '>=1.36.0-0 <1.38.0-0'
+    maintainers:
+    - email: cloudnative@nutanix.com
+      name: nutanix-cloud-native-bot
+    name: cnaos-baremetal-nkp
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/CNAOS-120-stg-cnaos-baremetal-nkp-helm-2/cnaos-baremetal-nkp-1.2.0-2-stg.tgz
+    version: 1.2.0-2-stg
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: added
+          description: Support for Cloud Native CN-AOS Control Plane
+        - kind: added
+          description: Support for Nutanix Kubernetes Platform on Baremetal
+        - kind: added
+          description: Support for Kubernetes 1.36 and 1.37
+      artifacthub.io/containsSecurityUpdates: "false"
+      artifacthub.io/links: |
+        - name: Nutanix CN-AOS Documentation
+          url: https://portal.nutanix.com/page/documents/list?type=software&filterKey=software&filterVal=Nutanix%20Cloud%20Native%20AOS
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
     appVersion: 1.2.0-1-stg
     created: "2026-12-10T14:41:58.698202853Z"
     dependencies:
@@ -20955,4 +21025,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-10T15:12:41.005505429Z"
+generated: "2026-12-10T21:10:59.543341414Z"
