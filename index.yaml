@@ -13303,6 +13303,16 @@ entries:
     version: 999.999.129-stg
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-10T09:04:17.271248371Z"
+    description: A Helm chart for CN-AOS Metadata Exporter
+    digest: 7831b2173bb87bf7f7e7f766fab59b52d46de7224aa6052fc0b3c216b134b1b0
+    name: ncs-metadata-exporter
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/CNAOS-120-stg-ncs-metadata-exporter-helm-2/ncs-metadata-exporter-1.2.0-312-stg.tgz
+    version: 1.2.0-312-stg
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2026-05-20T19:23:25.458720518Z"
     description: A Helm chart for CN-AOS Metadata Exporter
     digest: b0873218cb5fa12a3dfa0f3b0531ba4d706731e14dcc95eb6c40df91a52d1fbe
@@ -20778,4 +20788,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-10T08:07:38.761516853Z"
+generated: "2026-12-10T09:04:17.269833999Z"
