@@ -12529,6 +12529,16 @@ entries:
     version: 999.999.658-stg
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-10T06:37:31.516220552Z"
+    description: A Helm chart for Container Network Interface (CNI) plugin for CN-AOS
+    digest: baea684d2bc5ac7e73581c38cc19b42796de70f7be16fa98a10f9cafc7b61efc
+    name: ncs-cni
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/CNAOS-120-stg-ncs-cni-helm/ncs-cni-1.2.0-1312-stg.tgz
+    version: 1.2.0-1312-stg
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2026-05-20T19:23:25.456986435Z"
     description: A Helm chart for Container Network Interface (CNI) plugin for CN-AOS
     digest: babf5ea66ca3228929f0c9930f763ff0c442599638f7bc25a6d3240552b7f2fe
@@ -20689,4 +20699,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-08T21:07:17.774617533Z"
+generated: "2026-12-10T06:37:31.513533706Z"
