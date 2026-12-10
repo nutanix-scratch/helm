@@ -13622,6 +13622,16 @@ entries:
     version: 999.999.1176-stg
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-10T08:00:16.837439408Z"
+    description: A Helm chart for CN-AOS NXCTL service
+    digest: d47397f0b45f022cb44351f49525c22efd82b1b2bffe62f903741968d71ec7ee
+    name: ncs-nxctl
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/CNAOS-120-stg-ncs-nxctl-helm/ncs-nxctl-1.2.0-2272-stg.tgz
+    version: 1.2.0-2272-stg
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2026-05-20T19:23:25.459528403Z"
     description: A Helm chart for CN-AOS NXCTL service
     digest: 652a84d1c9940913e80a3cc9afc9f9a44755e643edbd6436142c48bd59a25c7a
@@ -20739,4 +20749,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-10T07:55:29.928042115Z"
+generated: "2026-12-10T08:00:16.835877885Z"
