@@ -1892,6 +1892,16 @@ entries:
   cnaos-lvm-vg-operator:
   - apiVersion: v2
     appVersion: 0.1.0
+    created: "2026-12-10T07:55:29.930458034Z"
+    description: A Helm chart for Kubernetes
+    digest: 86837b7d4b3b46257e3fdf3c26d10d6af8499f3964e257c84e0aa749bdce9806
+    name: cnaos-lvm-vg-operator
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/CNAOS-120-stg-cnaos-lvm-vg-operator-hem/cnaos-lvm-vg-operator-1.2.0-600-stg.tgz
+    version: 1.2.0-600-stg
+  - apiVersion: v2
+    appVersion: 0.1.0
     created: "2026-05-20T19:23:25.454182557Z"
     description: A Helm chart for Kubernetes
     digest: 786b2f7303e0bd04d1c3c202f2ac3664291c4f6ba08db3c31019d0b206e6b717
@@ -20729,4 +20739,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-10T07:53:51.177205554Z"
+generated: "2026-12-10T07:55:29.928042115Z"
