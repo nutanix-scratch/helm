@@ -12405,6 +12405,16 @@ entries:
     version: 999.999.2035-stg
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-10T10:56:58.792940664Z"
+    description: A Helm chart for CN-AOS Cluster Operator
+    digest: 10a086bfa3390fa75c93374905961938e27f6cd19ffd1491f77c47e04dcb3cbd
+    name: ncs-cluster-operator
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/CNAOS-120-stg-ncs-cluster-operator-helm-3/ncs-cluster-operator-1.2.0-4531-stg.tgz
+    version: 1.2.0-4531-stg
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2026-05-20T19:23:25.456208224Z"
     description: A Helm chart for CN-AOS Cluster Operator
     digest: 84d0e0dc6588b8954cee7157e84b616770462982d59a89111ee52d92d7946756
@@ -20832,4 +20842,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-10T09:16:44.619699482Z"
+generated: "2026-12-10T10:56:58.790560467Z"
