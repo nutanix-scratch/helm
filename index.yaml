@@ -7391,6 +7391,29 @@ entries:
   nai-core:
   - apiVersion: v2
     appVersion: 0.1.0
+    created: "2026-12-11T22:15:16.616704024Z"
+    dependencies:
+    - name: oauth2-proxy
+      repository: ""
+      version: 10.7.0
+    - name: nai-clickhouse-keeper
+      repository: ""
+      version: 2.2.3
+    - name: nai-clickhouse-server
+      repository: ""
+      version: 2.2.5
+    - name: nai-clickhouse-schemas
+      repository: ""
+      version: 2.2.5
+    description: A Helm chart for NAI core components
+    digest: 3d6a3913945bbc8707f80e4c77b810a3126508d509dcd3f06f7e36ddae53bb64
+    name: nai-core
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/NAI-2.9.0/nai-core-2.9.0.tgz
+    version: 2.9.0
+  - apiVersion: v2
+    appVersion: 0.1.0
     created: "2026-09-21T10:23:46.129406635Z"
     dependencies:
     - name: oauth2-proxy
@@ -7620,6 +7643,29 @@ entries:
     - https://github.com/nutanix-scratch/helm/releases/download/nai-2.5.0-v2/nai-core-2.5.0-rc0.tgz
     version: 2.5.0-rc0
   nai-operators:
+  - apiVersion: v2
+    appVersion: 0.1.0
+    created: "2026-12-11T22:15:16.637855384Z"
+    dependencies:
+    - name: nai-clickhouse-crd
+      repository: ""
+      version: 1.1.1
+    - name: nai-clickhouse-operator
+      repository: ""
+      version: 1.2.1
+    - name: ai-gateway-crds-helm
+      repository: ""
+      version: v1.3.0
+    - name: ai-gateway-helm
+      repository: ""
+      version: v1.3.0
+    description: A Helm chart for CRDs and Operators required by NAI Core
+    digest: a0461feb5d699cc3a4296554ac694167048824951e3e94c1b884ce6964fb4119
+    name: nai-operators
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/NAI-2.9.0/nai-operators-2.9.0.tgz
+    version: 2.9.0
   - apiVersion: v2
     appVersion: 0.1.0
     created: "2026-09-21T10:23:46.153212177Z"
@@ -21068,4 +21114,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-10T21:38:43.694901295Z"
+generated: "2026-12-11T22:15:16.600308901Z"
