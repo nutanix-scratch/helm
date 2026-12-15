@@ -16682,6 +16682,37 @@ entries:
   - annotations:
       appType: Application
     apiVersion: v2
+    created: "2026-12-15T05:41:20.851173508Z"
+    dependencies:
+    - condition: clustermgmt-nc2.enabled
+      name: clustermgmt-nc2
+      repository: https://artifactory.dyn.ntnxdpro.com:443/artifactory/canaveral-helm/
+      version: 0.1.4
+    - condition: batch-service.enabled
+      name: batch-service
+      repository: https://artifactory.dyn.ntnxdpro.com:443/artifactory/canaveral-helm/
+      version: 7.5.14
+    - condition: security-dashboard.enabled
+      name: security-dashboard
+      repository: https://artifactory.dyn.ntnxdpro.com:443/artifactory/canaveral-helm/
+      version: 7.5.14
+    - condition: objects-lite.enabled
+      name: objects-lite
+      repository: https://artifactory.dyn.ntnxdpro.com:443/artifactory/canaveral-helm/
+      version: 7.5.3
+    description: An Umbrella Helm chart representing the PC Platform
+    digest: 3c5411502201019702ddbd3eee33864d7d8ee94578baa80b27b8f3e008d3c9cb
+    keywords:
+    - security-dashboard
+    - batch-service
+    - objects-lite
+    name: pc-app-aws
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/pc.7.5.2.8-rc-1/pc-app-aws-7.5.16.tgz
+    version: 7.5.16
+  - annotations:
+      appType: Application
+    apiVersion: v2
     created: "2026-10-11T09:31:35.80827918Z"
     dependencies:
     - condition: clustermgmt-nc2.enabled
@@ -17383,6 +17414,32 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/pc.7.6-rc-1/pc-app-azure-7.6.49.tgz
     version: 7.6.49
+  - annotations:
+      appType: Application
+    apiVersion: v2
+    created: "2026-12-15T05:41:20.85338585Z"
+    dependencies:
+    - condition: batch-service.enabled
+      name: batch-service
+      repository: https://artifactory.dyn.ntnxdpro.com:443/artifactory/canaveral-helm/
+      version: 7.5.14
+    - condition: security-dashboard.enabled
+      name: security-dashboard
+      repository: https://artifactory.dyn.ntnxdpro.com:443/artifactory/canaveral-helm/
+      version: 7.5.14
+    - condition: objects-lite.enabled
+      name: objects-lite
+      repository: https://artifactory.dyn.ntnxdpro.com:443/artifactory/canaveral-helm/
+      version: 7.5.3
+    description: An Umbrella Helm chart representing the PC Platform
+    digest: 9fb861730470460c70e9af5377089ad6f75753005bbca91f274871e2c2294b3b
+    keywords:
+    - batch-service
+    - objects-lite
+    name: pc-app-azure
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/pc.7.5.2.8-rc-1/pc-app-azure-7.5.16.tgz
+    version: 7.5.16
   - annotations:
       appType: Application
     apiVersion: v2
@@ -21114,4 +21171,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-11T22:15:16.600308901Z"
+generated: "2026-12-15T05:41:20.848019774Z"
