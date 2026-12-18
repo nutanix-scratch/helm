@@ -15172,6 +15172,59 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/flow-container-security-1.0.0-staging-helm-chart/nutanix-core-flow-container-security-1.0.0-staging.tgz
     version: 1.0.0-staging
+  nutanix-core-flow-ovn-kubernetes:
+  - apiVersion: v2
+    appVersion: 1.1.2-rc2
+    created: "2026-12-18T12:16:39.505194195Z"
+    dependencies:
+    - condition: multus.enabled
+      name: multus
+      repository: ""
+      tags:
+      - multus
+      version: 1.1.0
+    - name: ovnkube-db
+      repository: ""
+      tags:
+      - ovnkube-db
+      version: 1.1.0
+    - name: ovnkube-master
+      repository: ""
+      tags:
+      - ovnkube-master
+      version: 1.1.0
+    - name: ovnkube-control-plane
+      repository: ""
+      tags:
+      - ovnkube-control-plane
+      version: 1.1.0
+    - name: ovnkube-zone-controller
+      repository: ""
+      tags:
+      - ovnkube-zone-controller
+      version: 1.1.0
+    - name: ovnkube-single-node-zone
+      repository: ""
+      tags:
+      - ovnkube-single-node-zone
+      version: 1.1.0
+    - name: ovnkube-node
+      repository: ""
+      tags:
+      - ovnkube-node
+      version: 1.1.0
+    - name: ovs-node
+      repository: ""
+      tags:
+      - ovs-node
+      version: 1.1.0
+    description: A Helm chart for ovn-kubernetes used for flow CNI
+    digest: 9914ae86fb673efe1353cba7174314d3bc9de11dfdf6be26512b264b33304a4f
+    name: nutanix-core-flow-ovn-kubernetes
+    type: application
+    urls:
+    - https://github.com/nutanix-scratch/helm/releases/download/flow-ovn-kubernetes-1.1.2-rc2/nutanix-core-flow-ovn-kubernetes-1.1.2-rc2.tgz
+    version: 1.1.2-rc2
   nutanix-core-pc-nim-umbrella:
   - annotations:
       appType: Application
@@ -21211,4 +21264,4 @@ entries:
     urls:
     - https://github.com/nutanix-scratch/helm/releases/download/NCM_1.5_Release_RC3_Final_All_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-16T16:39:01.25188114Z"
+generated: "2026-12-18T12:16:39.500216244Z"
